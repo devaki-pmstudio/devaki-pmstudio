@@ -4,7 +4,7 @@
 
 [View my portfolio](https://devaki-pmstudio.github.io/devakinray.github.io/)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/devakinray/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello.devakiray@gmail.com) [![Blog](https://img.shields.io/badge/Blog-C2410C?style=for-the-badge&logo=substack&logoColor=white)](https://devakiray.substack.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/devakinray/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello.devakiray@gmail.com) [![Blog](https://img.shields.io/badge/Blog-C2410C?style=for-the-badge&logo=substack&logoColor=white)](https://substack.com/@thedevakiray)
 
 I work at the intersection of program delivery, academic operations and learner experience, with 8+ years across EdTech, SaaS, FinTech and learning services. I currently support executive education programs across IIT Delhi, IIT Jammu and IIM Kashipur.
 
