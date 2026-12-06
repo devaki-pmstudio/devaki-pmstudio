@@ -1,10 +1,17 @@
+<table>
+<tr>
+<td width="200" align="center"><img src="images/profile.jpg" width="180" alt="Devaki Nandan Ray"></td>
+<td>
+
 # Devaki Nandan Ray
 
 **Manager, Program at TeamLease EdTech | Executive Education and Program Delivery | Noida, India**
 
-[View my portfolio](https://devaki-pmstudio.github.io/devakinray.github.io/)
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/devakinray/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello.devakiray@gmail.com) [![Blog](https://img.shields.io/badge/Blog-C2410C?style=for-the-badge&logo=substack&logoColor=white)](https://substack.com/@thedevakiray)
+
+</td>
+</tr>
+</table>
 
 I work at the intersection of program delivery, academic operations and learner experience, with 8+ years across EdTech, SaaS, FinTech and learning services. I currently support executive education programs across IIT Delhi, IIT Jammu and IIM Kashipur.
 
@@ -48,6 +55,24 @@ I work at the intersection of program delivery, academic operations and learner 
 - **Advantmed India:** Led a team of 13; grew client relationships by 30%
 - **GirnarSoft (InsuranceDekho):** Client complaints down 50%; response time from 36 to 24 hours
 
+## Work Moments
+
+<table>
+<tr>
+<td colspan="2"><img src="images/microsoft.jpg" alt="At a Microsoft office"><br><sub>At a Microsoft office</sub></td>
+</tr>
+<tr>
+<td colspan="2"><img src="images/cohort.jpg" alt="Group photo at an event"><br><sub>Group photo at an event</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="images/virtual-session.jpg" alt="In a virtual session"><br><sub>In a virtual session</sub></td>
+<td width="50%"><img src="images/team-outing.jpg" alt="Team outing"><br><sub>Team outing</sub></td>
+</tr>
+<tr>
+<td colspan="2"><img src="images/team-dinner.jpg" alt="Team dinner"><br><sub>Team dinner</sub></td>
+</tr>
+</table>
+
 ## Certifications
 
 - Agile Foundations
@@ -61,3 +86,7 @@ I work at the intersection of program delivery, academic operations and learner 
 
 - **MBA**, Biju Patnaik University of Technology (2015 - 2017)
 - **BBA**, Utkal University (2012 - 2015)
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/devakinray/) | [Email](mailto:hello.devakiray@gmail.com) | [Substack](https://substack.com/@thedevakiray)
